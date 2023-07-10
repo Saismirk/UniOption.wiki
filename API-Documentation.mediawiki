@@ -1,3 +1,0 @@
-== Classes ==
-=== [[Option|Option&lt;T&gt;]] ===
-=== ValueOption&lt;T&gt; ===
